@@ -1,0 +1,41 @@
+================================================================================
+DAHAB TV — CRYPTOGRAPHIC INTELLECTUAL PROPERTY & OWNERSHIP PROOF CERTIFICATE
+شهادة إثبات الملكية الرقمية والأسبقية الزمنية لمشروع دهب TV
+================================================================================
+
+Project Name      : Dahab TV (دهب TV) & Dahab Player Pro (مشغل دهب برو)
+Copyright Owner   : Dahab TV (todaytodie2-collab) — All Rights Reserved
+License Type      : Proprietary Closed-Source Software (NOT Open-Source)
+Release Version   : Dahab TV v2.14.1 (versionCode 55) + Player Pro v1.6.3 (versionCode 17)
+Timestamp (UTC)   : 2026-11-26T16:32:21Z
+Private Source    : https://github.com/todaytodie2-collab/dahab-tv (PRIVATE — Closed Source)
+Official Showcase : https://github.com/todaytodie2-collab/dahab-tv-official (PUBLIC — Binaries & Docs Only)
+
+--------------------------------------------------------------------------------
+1. EXCLUSIVE ANDROID SIGNING AUTHORITY (ONLY AUTHENTIC CERTIFICATE)
+--------------------------------------------------------------------------------
+APK Signing Certificate SHA-256:
+3277dcb4e9990cd5cd262070a5ebd55ba1dd9b6093596b6ac1c91690702722a6
+
+--------------------------------------------------------------------------------
+2. CRYPTOGRAPHIC SHA-256 DIGESTS OF SEALED SOURCE & OFFICIAL ASSETS
+--------------------------------------------------------------------------------
+8350419e4dc3a3069a5676b3ed27ae9887b99cebbaa68ee077b0de72249399e7  SEAL_SHA256_MANIFEST.txt (Merkle Root of 6,543 closed-source project files)
+3f4ee5e20eba2bc39dc9956d55688d96a7473a393892e0e0ce259dba4bd3253d  Dahab_TV_v2.14.1.apk (81989859 bytes)
+3a0d6ae37e6e00f6952b0db16674cd35fe7c08f47ba0ad2dbeebe1dc7b119cad  Dahab_Player_Pro_v1.6.3.apk (10459439 bytes)
+c66bba9bc6b531ad0ebbbeaf74d4fc759a2b33aba0ba176f611c470337195492  Dahab_TV_3D_Icon_xxxhdpi.png
+c3a79d35c091b79bb6ff48cd97f927042c83e6fa69a6611f64533a6ad81d9b56  Dahab_Player_Pro_3D_Icon_xxxhdpi.png
+b9944dffd6ec7704957b289e9b372e1c9cbab06ca2aed8fc370c80637d094702  dahab_github_banner.png
+2ce65f351538f7bff978ab4b81ee18dd8e06ae8275f4ce7f364677cfc5ce552b  Dahab_TV_Official_Trailer_16x9.mp4
+9b5a31545c75b21d7768d6dba96d7ca93b82c880f84608689532deaf3edd4a28  Dahab_TV_Official_Reels_9x16.mp4
+
+--------------------------------------------------------------------------------
+3. BLOCKCHAIN VERIFICATION (OPENTIMESTAMPS / BITCOIN)
+--------------------------------------------------------------------------------
+This document is cryptographically timestamped on the Bitcoin blockchain via
+OpenTimestamps in the companion proof file:
+  DAHAB_TV_OWNERSHIP_PROOF_v2.14.1.txt.ots
+
+Anyone or any legal authority / DMCA agent can verify mathematical proof of
+prior existence using OpenTimestamps (https://opentimestamps.org) or `ots verify`.
+================================================================================
