@@ -7,8 +7,8 @@
 **منصة سينمائية عربية متكاملة للهواتف والأجهزة اللوحية وشاشات Android TV و Google TV و TV Box**  
 *A flagship Arabic Cinema Red 4D streaming experience for Android Phone, Tablet & Android TV — powered by Dahab Player Pro (Hybrid Media3 + libVLC All-Formats Engine).*
 
-[![Latest Release](https://img.shields.io/badge/Dahab%20TV-v2.15.2-E50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/todaytodie2-collab/dahab-tv-official/releases/latest)
-[![Player Pro](https://img.shields.io/badge/Dahab%20Player%20Pro-v1.7.1-B20710?style=for-the-badge&logo=vlcmediaplayer&logoColor=white)](https://github.com/todaytodie2-collab/dahab-tv-official/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Dahab%20TV-v2.15.3-E50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/todaytodie2-collab/dahab-tv-official/releases/latest)
+[![Player Pro](https://img.shields.io/badge/Dahab%20Player%20Pro-v1.7.2-B20710?style=for-the-badge&logo=vlcmediaplayer&logoColor=white)](https://github.com/todaytodie2-collab/dahab-tv-official/releases/latest)
 [![Downloader Code](https://img.shields.io/badge/Android%20TV%20Downloader-5259588-181216?style=for-the-badge&logo=androidtv&logoColor=FF4D57)](https://todaytodie2-collab.github.io/dahab-endpoint/)
 [![License](https://img.shields.io/badge/License-Closed%20Source%20%7C%20All%20Rights%20Reserved-050507?style=for-the-badge&logo=shield&logoColor=E50914)](LICENSE)
 
@@ -32,22 +32,23 @@
 
 | التطبيق | الإصدار | الحجم | رابط التحميل الرسمي |
 |---|---|---|---|
-| **🎬 دهب TV (للهواتف والشاشات — Universal APK)** | **`v2.15.2`** *(Code 60)* | `78.24 MB` | [**تحميل Dahab_TV_v2.15.2.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v2.15.2/Dahab_TV_v2.15.2.apk) |
-| **▶️ مشغل دهب برو الشامل (Dahab Player Pro — Media3 + libVLC)** | **`v1.7.1`** *(Code 20)* | `46.28 MB` | [**تحميل Dahab_Player_Pro_v1.7.1.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v2.15.2/Dahab_Player_Pro_v1.7.1.apk) |
+| **🎬 دهب TV (للهواتف والشاشات — Universal APK)** | **`v2.15.3`** *(Code 61)* | `78.46 MB` | [**تحميل Dahab_TV_v2.15.3.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v2.15.3/Dahab_TV_v2.15.3.apk) |
+| **▶️ مشغل دهب برو الشامل (Dahab Player Pro — Media3 + libVLC)** | **`v1.7.2`** *(Code 21)* | `46.28 MB` | [**تحميل Dahab_Player_Pro_v1.7.2.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v2.15.3/Dahab_Player_Pro_v1.7.2.apk) |
 | **🌐 صفحة الهبوط الدائمة (تحديث تلقائي)** | **دائماً الأحدث** | مباشر | [**todaytodie2-collab.github.io/dahab-endpoint**](https://todaytodie2-collab.github.io/dahab-endpoint/) |
 | **📺 كود Downloader لشاشات Android TV / Fire TV** | **دائم مدى الحياة** | — | **`5259588`** |
 
 ---
 
-## ✨ أبرز المميزات السينمائية (v2.15.2 + Player Pro v1.7.1)
+## ✨ أبرز المميزات السينمائية (v2.15.3 + Player Pro v1.7.2)
 
-- **🎬 مكتبة محدّثة بجاهزية 100%**: **1,039 عملاً** (724 فيلماً و283 مسلسلاً) و**2,408 حلقة** مع **8,104+ سيرفر** و**صفر محتوى بلا سيرفرات**، مع تحديث خرائط ومرجعيات ايجي ديد/ميجا ماكس إلى النطاق الحي `egweg1.sbs`.
+- **🎬 مكتبة محدّثة بجاهزية 100%**: **1,058 عملاً** (737 فيلماً و289 مسلسلاً) و**2,471 حلقة** مع **8,281 سيرفر** و**صفر محتوى بلا سيرفرات**، مع تحديث خرائط ومرجعيات ايجي ديد/ميجا ماكس إلى النطاق الحي `egweg1.sbs`.
+- **✅ إصلاح بلاغ مسلسل «كلبش 3»**: استعادة الحلقات الثلاثين كاملة بعد فحص حي للصوت والصورة والمدة، وإزالة حلقة كانت تعرض محتوى غير مطابق لعنوان العمل.
 - **🎬 السلاسل والمجموعات السينمائية والتوصيات الذكية**: استكشف سلاسل الأفلام العالمية وصف **«لأنك شاهدت...»** المخصص من سجل مشاهدتك المحلي مع **«أعمال مشابهة»**.
 - **⬇️ مدير التحميل للمشاهدة بدون إنترنت + منبّهات المباريات + فلاتر البحث المتقدمة**: حمّل الأفلام والحلقات مباشرة على هاتفك وشاهدها أوفلاين في مشغل دهب برو، وتلقَّ تنبيهاً تلقائياً قبل بداية المباراة بـ 10 دقائق.
 - **⚡ تبديل تلقائي لقنوات البث المباشر بدون تجمّد + تحكم تفاعلي داخل `PiP`**: ينتقل مشغل دهب برو تلقائياً لقناة بديلة عند أي تقطيع أو تجمّد مع أزرار تشغيل وتقديم/ترجيع داخل النافذة المصغرة.
 
 - **📡 327+ قناة بث مباشر ودليل البرامج الحي (`EPG`)**: 327 قناة نشطة ومفحوصة ومصنفة بفلتر عائلي صارم، مع عرض **«يُعرض الآن والتالي»** وشريط تقدّم مباشر على الكروت وعرض الجدول الكامل بالضغط المطوّل على أي قناة.
-- **▶️ مشغل دهب برو الشامل (`v1.7.1` — المحرك الهجين `Media3 + libVLC / FFmpeg`)**: يجمع سرعة `Media3` الفائقة مع القوة الشاملة لمكتبة `libVLC 3.6.5` (LGPL v2.1) لدعم **100% من صيغ الفيديو والصوت والترجمة** (`WMV, WMA, RMVB, ASF, DivX, AV1, HEVC 10-bit, MPEG-2, MP2, AC-3, E-AC-3, DTS, TrueHD, APE, WavPack, AIFF, ASS/SSA`) مع تحويل تلقائي ذكي لإنقاذ أي بث أو ملف وخيار تبديل يدوي داخل الإعدادات ورفع الصوت حتى `200%`.
+- **▶️ مشغل دهب برو الشامل (`v1.7.2` — المحرك الهجين `Media3 + libVLC / FFmpeg`)**: يجمع سرعة `Media3` الفائقة مع القوة الشاملة لمكتبة `libVLC 3.6.5` (LGPL v2.1) لدعم **100% من صيغ الفيديو والصوت والترجمة** (`WMV, WMA, RMVB, ASF, DivX, AV1, HEVC 10-bit, MPEG-2, MP2, AC-3, E-AC-3, DTS, TrueHD, APE, WavPack, AIFF, ASS/SSA`) مع تحويل تلقائي ذكي لإنقاذ أي بث أو ملف وخيار تبديل يدوي داخل الإعدادات ورفع الصوت حتى `200%`.
 - **🛡️ دروع حماية البوسترات الأربعة**: نظام حماية تلقائي متكامل مع بروكسي صور على السيرفر يضمن ظهور بوسترات جميع الأفلام والمسلسلات بوضوح فائق على كل الأجهزة والشاشات القديمة والحديثة.
 - **🔴 واجهة السينما الحمراء 4D (`Cinema Red Obsidian`)**: بانر رئيسي سينمائي بتريلر حيّ مدمج (وضع الزائر بدون تسجيل دخول) على التلفاز والآيباد والهواتف، وقائمة جانبية زجاجية بالطلب (`☰`)، وقسم خاص لعروض المصارعة.
 - **👤 بروفايل ذكي وتتبع «تمت المشاهدة ✓»**: عرض المفضلة وما تشاهده الآن وما أتممته بشارة خضراء «تمت المشاهدة ✓» لكل فيلم وحلقة، مع مزامنة فورية بين الهاتف والتلفاز عبر كود المزامنة (`DHB-XXXXXX`) أو نفس شبكة الواي فاي.
@@ -83,8 +84,8 @@
   3277dcb4e9990cd5cd262070a5ebd55ba1dd9b6093596b6ac1c91690702722a6
   ```
 - **بصمات SHA-256 للإصدار الحالي**:
-  - `Dahab_TV_v2.15.2.apk`: `e241dee7fdf37952fc8f02b6e76a3f07b973734021f83d08c260255ff9c2aac7`
-  - `Dahab_Player_Pro_v1.7.1.apk`: `1b4c92a228fc77032d485115e676ab91f55b1bae9059d6a80645385c6b32e6b5`
+  - `Dahab_TV_v2.15.3.apk`: `16cb11dbeb34f1c4877c27e3679138dedfad92a930a04b5a18853dd37bc5b5d3`
+  - `Dahab_Player_Pro_v1.7.2.apk`: `79a492d288d9ab3aaef83df29e512fa4ceb583d441da2b0596f71225748d0550`
 - **ملاحظة حول Google Play للحماية (Play Protect)**: ظهور رسالة «ننصح بفحص التطبيق» عند تثبيت أي APK من خارج متجر Google Play هو إجراء روتيني طبيعي في أندرويد 13/14/15 — اضغط **«فحص التطبيق»** لإتمام الفحص والتثبيت بأمان خلال 3–5 ثوانٍ.
 - **توثيق الملكية على البلوكتشين (OpenTimestamps)**: محفوظ في [`ownership_proof/DAHAB_TV_OWNERSHIP_PROOF_v2.14.1.txt`](ownership_proof/DAHAB_TV_OWNERSHIP_PROOF_v2.14.1.txt) مع ملف الختم الزمني [`.ots`](ownership_proof/DAHAB_TV_OWNERSHIP_PROOF_v2.14.1.txt.ots).
 
