@@ -7,7 +7,7 @@
 **منصة سينمائية عربية متكاملة للهواتف والأجهزة اللوحية وشاشات Android TV و Google TV و TV Box**  
 *A flagship Arabic Cinema Red 4D streaming experience for Android Phone, Tablet & Android TV — powered by Dahab Player Pro (Hybrid Media3 + libVLC All-Formats Engine).*
 
-[![Latest Release](https://img.shields.io/badge/Dahab%20TV-v2.17.3-E50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/todaytodie2-collab/dahab-tv-official/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Dahab%20TV-v3.0.0-E50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/todaytodie2-collab/dahab-tv-official/releases/latest)
 [![Player Pro](https://img.shields.io/badge/Dahab%20Player%20Pro-v1.7.12-B20710?style=for-the-badge&logo=vlcmediaplayer&logoColor=white)](https://github.com/todaytodie2-collab/dahab-tv-official/releases/latest)
 [![Downloader Code](https://img.shields.io/badge/Android%20TV%20Downloader-5259588-181216?style=for-the-badge&logo=androidtv&logoColor=FF4D57)](https://todaytodie2-collab.github.io/dahab-endpoint/)
 [![License](https://img.shields.io/badge/License-Closed%20Source%20%7C%20All%20Rights%20Reserved-050507?style=for-the-badge&logo=shield&logoColor=E50914)](LICENSE)
@@ -32,14 +32,14 @@
 
 | التطبيق | الإصدار | الحجم | رابط التحميل الرسمي |
 |---|---|---|---|
-| **🎬 دهب TV (للهواتف والشاشات — Universal APK)** | **`v2.17.3`** *(Code 78)* | `75.56 MB` | [**تحميل Dahab_TV_v2.17.3.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v2.17.3/Dahab_TV_v2.17.3.apk) |
-| **▶️ مشغل دهب برو الشامل (Dahab Player Pro — Media3 + libVLC)** | **`v1.7.12`** *(Code 31)* | `46.31 MB` | [**تحميل Dahab_Player_Pro_v1.7.12.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v2.17.3/Dahab_Player_Pro_v1.7.12.apk) |
+| **🎬 دهب TV (للهواتف والشاشات — Universal APK)** | **`v3.0.0`** *(Code 80)* | `75.63 MB` | [**تحميل Dahab_TV_v3.0.0.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v3.0.0/Dahab_TV_v3.0.0.apk) |
+| **▶️ مشغل دهب برو الشامل (Dahab Player Pro — Media3 + libVLC)** | **`v1.7.12`** *(Code 31)* | `46.31 MB` | [**تحميل Dahab_Player_Pro_v1.7.12.apk**](https://github.com/todaytodie2-collab/dahab-tv-official/releases/download/v3.0.0/Dahab_Player_Pro_v1.7.12.apk) |
 | **🌐 صفحة الهبوط الدائمة (تحديث تلقائي)** | **دائماً الأحدث** | مباشر | [**todaytodie2-collab.github.io/dahab-endpoint**](https://todaytodie2-collab.github.io/dahab-endpoint/) |
 | **📺 كود Downloader لشاشات Android TV / Fire TV** | **دائم مدى الحياة** | — | **`5259588`** |
 
 ---
 
-## ✨ أبرز المميزات السينمائية (v2.17.3 + Player Pro v1.7.12)
+## ✨ أبرز المميزات السينمائية (v3.0.0 + Player Pro v1.7.12)
 
 - **🎬 مكتبة ضخمة بتدقيق وهوية قانونية 100%**: **2,085 عملاً** و**3,878 حلقة** بتوافر **100.0%** (**صفر أعمال أو حلقات بلا سيرفرات**) مع تطبيق المعرفات القانونية الثابتة للحلقات (`series:sXX:eXXXX`)، وتوحيد هوية **11,918 ممثلاً ومخرجاً** بالعربية والإنجليزية عبر مكتبة الممثلين الموحدة، مدعومة بمحرك **حارس بوابة الحلقات #17 (`episode_gatekeeper`)**.
 - **▶️ مشغل فيديو داخلي مدمج (`Media3 + FFmpeg`)**: تشغيل فوري مباشرة داخل التطبيق بدون الحاجة للانتقال لتطبيق خارجي عند رغبتك، مع عودة فورية لنفس موضع الصفحة أو تفاصيل المباراة بضغطة رجوع واحدة، أو التشغيل عبر **مشغل دهب برو الشامل** بنقرة زر.
@@ -81,8 +81,8 @@
   3277dcb4e9990cd5cd262070a5ebd55ba1dd9b6093596b6ac1c91690702722a6
   ```
 - **بصمات SHA-256 للإصدار الحالي**:
-  - `Dahab_TV_v2.17.3.apk`: `dac8bb0a457c760bcd198d77510e2f8ac19d8e526bef97ffa8ea3f4268b250b9`
-  - `Dahab_Player_Pro_v1.7.12.apk`: `aed9eae95f8d73cde28eb8142e79af408f09df4e37cb44031bc01ca9862465d6`
+  - `Dahab_TV_v3.0.0.apk`: `b3c68c19a4944f6bc6542b29eb65f09bb7e7b026bd3902ce6d24a6e7c35c441c`
+  - `Dahab_Player_Pro_v1.7.12.apk`: `926b25505b20f894a1f025e126ccae6121389ca8bfd5708d4f375ebe9ecb01e3`
 - **ملاحظة حول Google Play للحماية (Play Protect)**: ظهور رسالة «ننصح بفحص التطبيق» عند تثبيت أي APK من خارج متجر Google Play هو إجراء روتيني طبيعي في أندرويد 13/14/15 — اضغط **«فحص التطبيق»** لإتمام الفحص والتثبيت بأمان خلال 3–5 ثوانٍ.
 - **توثيق الملكية على البلوكتشين (OpenTimestamps)**: محفوظ في [`ownership_proof/DAHAB_TV_OWNERSHIP_PROOF_v2.14.1.txt`](ownership_proof/DAHAB_TV_OWNERSHIP_PROOF_v2.14.1.txt) مع ملف الختم الزمني [`.ots`](ownership_proof/DAHAB_TV_OWNERSHIP_PROOF_v2.14.1.txt.ots).
 
